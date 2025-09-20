@@ -1,0 +1,7 @@
+D:\VScsharpiksprojects\TheLab5\TheLab5While\bin\Debug\TheLab5While.exe.config
+D:\VScsharpiksprojects\TheLab5\TheLab5While\bin\Debug\TheLab5While.exe
+D:\VScsharpiksprojects\TheLab5\TheLab5While\bin\Debug\TheLab5While.pdb
+D:\VScsharpiksprojects\TheLab5\TheLab5While\obj\Debug\TheLab5While.csproj.AssemblyReference.cache
+D:\VScsharpiksprojects\TheLab5\TheLab5While\obj\Debug\TheLab5While.csproj.CoreCompileInputs.cache
+D:\VScsharpiksprojects\TheLab5\TheLab5While\obj\Debug\TheLab5While.exe
+D:\VScsharpiksprojects\TheLab5\TheLab5While\obj\Debug\TheLab5While.pdb
